@@ -2,6 +2,17 @@
 
 Assignment 2 (Linear Classification Methods). A Perceptron written from scratch in NumPy predicts the binary class of a banknote specimen from four wavelet-based image features in the UCI Banknote Authentication dataset (`data_banknote_authentication.csv`).
 
+## Team Members
+
+| No. | Name                  | University ID |
+| --- | --------------------- | ------------- |
+| 1   | Anania Girma          | UGR/1373/16   |
+| 2   | Natnael Habteselassie | UGR/5666/16   |
+| 3   | Mihret Tena           | UGR/4204/16   |
+| 4   | Mulu Girmay           | UGR/3636/16   |
+| 5   | Teumay Werashe        | UGR/8281/16   |
+| 6   | Yeabsra Seyoum        | UGR/2175/16   |
+
 ## Project Workflow
 
 1. **Data Exploration**: Inspect the four features (`Variance_Wavelet`, `Skewness_Wavelet`, `Curtosis_Wavelet`, `Image_Entropy`), check for missing values and duplicates, and plot the class balance and per-class feature distributions.
@@ -18,14 +29,3 @@ pip install -r requirements.txt
 ```
 
 Open and run `Banknote_Authentication_Perceptron.ipynb` in Jupyter or VS Code.
-
-## Team Members
-
-| No. | Name                  | University ID |
-| --- | --------------------- | ------------- |
-| 1   | Anania Girma          | UGR/1373/16   |
-| 2   | Nathnael Habteselassie | UGR/5666/16   |
-| 3   | Mihret Tena           | UGR/4204/16   |
-| 4   | Mulu Girmay           | UGR/3636/16   |
-| 5   | Teumay Werashe        | UGR/8281/16   |
-| 6   | Yeabsra Seyoum        | UGR/2175/16   |
